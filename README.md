@@ -243,7 +243,7 @@ Designed a **hardware-software system** using **Arduino** and ultrasonic sensors
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=GauriPatki&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GauriPatki&theme=tokyo-night&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GauriPatki&theme=tokyo-night&hide_border=true" width="100%" />
 
 </div>
 
