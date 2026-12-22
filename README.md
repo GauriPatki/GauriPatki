@@ -203,7 +203,7 @@ Contributed to an AI-powered task management application designed for users with
 
 `AI` `Productivity` `Python` `Collaborative`
 
-🔗 [View Repository](https://github.com/apurvab15/adhd-task-manager)
+🔗 [View Repository](https://github.com/GauriPatki/adhd-task-manager)
 
 </td>
 <td width="50%" valign="top">
